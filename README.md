@@ -42,4 +42,4 @@ Each search starts from the order that OrensteinLab/Minimizers lists for that w,
 - S. Golan et al., *GreedyMini: Generating low-density DNA minimizers*, Bioinformatics 41 (2025). https://academic.oup.com/bioinformatics/article/41/Supplement_1/i275/8199415
 - S. G. Creadore, P. Berntsen, *Breaking the Binary-Lifting Barrier for DNA Minimizer Density* (2026), which optimizes a native DNA order for k = 5, w = 12. https://arxiv.org/abs/2611.32159
 
-Author: whiteshade15
+Author: Cyrus White (whiteshade15)
