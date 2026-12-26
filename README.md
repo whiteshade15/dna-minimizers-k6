@@ -42,4 +42,25 @@ Each search starts from the order that OrensteinLab/Minimizers lists for that w,
 - S. Golan et al., *GreedyMini: Generating low-density DNA minimizers*, Bioinformatics 41 (2025). https://academic.oup.com/bioinformatics/article/41/Supplement_1/i275/8199415
 - S. G. Creadore, P. Berntsen, *Breaking the Binary-Lifting Barrier for DNA Minimizer Density* (2026), which optimizes a native DNA order for k = 5, w = 12. https://arxiv.org/abs/2611.32159
 
+## k = 5, w = 8 to 15 (folder `k5/`)
+
+Eight orders on the 1024 DNA 5-mers, same definition and same checker (`python3 check.py 5 12 k5/w12_k5.txt`).
+Densities are exact: charged contexts / 4^(w+5).
+
+| w | charged contexts | density | best published value found | source of that value |
+|---|---|---|---|---|
+| 8 | 12334768 | 0.1838023663 | 0.1845902801 | OrensteinLab/Minimizers, DNA order for w=8 |
+| 9 | 44605321 | 0.1661677696 | 0.1669300124 | same order |
+| 10 | 163113505 | 0.1519112894 | 0.1525797155 | same order |
+| 11 | 601465961 | 0.1400397068 | 0.1407361960 | same order |
+| 12 | 2232941598 | 0.1299743074 | 0.1300527723 | Creadore and Berntsen, arXiv:2611.32159 |
+| 13 | 8324119322 | 0.1211318787 | 0.1215027392 | OrensteinLab/Minimizers, binary order for w=13-17, lifted to DNA |
+| 14 | 31137848534 | 0.1132788331 | 0.1135669598 | same order |
+| 15 | 117047229419 | 0.1064538350 | 0.1066728652 | same order |
+
+"Best published value found": the lowest density, recomputed here, among the 149 published k=5 orders of
+OrensteinLab/Minimizers (binary orders lifted to DNA both ways, and DNA orders) and OrensteinLab/10-minimizers
+(GreedyMini and related), plus the value reported in arXiv:2611.32159 for w=12.
+No result is given for w <= 7: our search program is not reliable there.
+
 Author: Cyrus White (whiteshade15)
